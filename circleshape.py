@@ -26,3 +26,6 @@ class CircleShape(pygame.sprite.Sprite):
     def collides_with(self, other) -> bool:
         distance = pygame.math.Vector2.distance_to(self.position, other.position)
         return distance <= (self.radius + other.radius)
+    
+    def kill (self):
+        pygame.sprite.Sprite.kill(self)
